@@ -1,6 +1,6 @@
 /* SETUP: paste the Web3Forms access key between the quotes. It is safe for this key to be public. */
 const ACCESS_KEY = "f9198af8-49fb-4a39-a04b-76987fa71ea1";
-const EMAIL = "peterobami@histolyte.com";
+const EMAIL = "info@peterobami.com";
 
 // Hidden field that catches automated spam
 document.querySelectorAll("form.send").forEach(f => f.insertAdjacentHTML("beforeend", '<input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">'));
