@@ -1,83 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-
-  <meta charset="UTF-8">
-  <title>Testimonials — Peter Obami</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<title>Share your testimonial</title>
+<meta name="claude:search" content="A form where people who have worked with Peter Obami write a testimonial and choose how their name appears. Red and white page. Also known as a review or feedback form.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tell Peter Obami how his coaching, mentoring or speaking helped you.">
+<link rel="canonical" href="https://peterobami.com/testimonials.html">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="favicon.png">
 </head>
 <body>
-
-<header>
-  <div class="logo">peterobami.com</div>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="services.html">Services</a>
-    <a href="programs.html">Programs</a>
-    <a href="testimonials.html">Testimonials</a>
-    <a href="blog.html">Blog</a>
-    <a href="faq.html">FAQ</a>
-    <a href="contact.html">Contact</a>
-    <a href="https://calendly.com/peterobami/new-meeting" class="cta-nav" target="_blank">Book a Session</a>
-  </nav>
-</header>
-
-<!-- TESTIMONIALS HERO -->
-<section class="hero small-hero">
-  <div class="hero-text">
-    <h1>Testimonials</h1>
-    <p>Real stories from people who transformed their lives through clarity, confidence, and guidance.</p>
-  </div>
-</section>
-
-<!-- TESTIMONIALS CONTENT -->
-<section class="section">
-
-  <h2>What People Are Saying</h2>
-
-  <div class="card">
-    <p>“Peter helped me gain clarity during one of the most confusing periods of my life. His guidance changed everything.”</p>
-    <p><strong>— Sarah M.</strong></p>
-  </div>
-
-  <div class="card">
-    <p>“I became more confident, more grounded, and more decisive. Peter’s mentorship is unmatched.”</p>
-    <p><strong>— Daniel K.</strong></p>
-  </div>
-
-  <div class="card">
-    <p>“Every session left me with breakthroughs. I finally feel like I’m moving forward.”</p>
-    <p><strong>— Aisha R.</strong></p>
-  </div>
-
-  <div class="card">
-    <p>“Peter has a way of helping you see what you couldn’t see before. Life‑changing.”</p>
-    <p><strong>- Michael T.</strong></p>
-  </div>
-
-  <!-- CTA -->
-  <div class="newsletter">
-    <h2>Ready to Start Your Journey?</h2>
-    <p>Book a session and begin your transformation today.</p>
-    <a href="https://calendly.com/peterobami/new-meeting" target="_blank">
-      <button type="button">Book a Session</button>
-    </a>
-  </div>
-
-</section>
-
-<footer>
-  <p>© 2026 peterobami.com</p>
-  <div class="social-links">
-    <a href="#">LinkedIn</a>
-    <a href="#">Instagram</a>
-    <a href="#">X</a>
-  </div>
-</footer>
-
-</body>
-</html>
+<header><div class="in"><b><a href="index.html">Peter Obami</a></b><nav aria-label="Main"><a href="index.html#programmes">Programmes</a><a href="index.html#speaking">Speaking</a><a href="index.html#contact">Contact</a></nav><a class="btn" href="index.html#check">Free leadership check</a></div></header>
+<style>
+.tt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:calc(100vh - 64px)}.tt>div:first-child{background:var(--r);color:#fff}.tt>div{padding:clamp(40px,6vw,88px) max(5vw,16px)}.tt h1{font-size:clamp(36px,4.6vw,60px)}.tt>div:first-child p{margin-top:22px;font-size:18px}
+@media(max-width:860px){.tt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="tt"><div><h1>How did our work help you?</h1><p>Whether I coached you, mentored you or spoke at your event, your words help the next person decide whether to get in touch.</p><p>The most useful testimonials say what was happening before, and what changed. Two or three sentences is plenty.</p><p>I read each one before it goes on the site.</p></div>
+<div><form class="send" data-kind="Testimonial"><div class="two"><label>Name<input id="tn" name="name" autocomplete="name" required></label><label>Email (not published)<input id="te" name="email" type="email" autocomplete="email" required></label></div>
+<label>Role and organisation (optional)<input id="to" name="role"></label>
+<label>How do you know Peter?<select id="tk" name="relationship"><option>Coaching</option><option>Mentoring</option><option>Talk or workshop</option><option>Consulting</option><option>Worked together</option><option>The Foundation</option></select></label>
+<label>What was happening before?<textarea id="tb" name="before" rows="3"></textarea></label>
+<label>What changed?<textarea id="tc" name="testimonial" rows="5" required></textarea></label>
+<label>Show my name as<select id="ts" name="display_name"><option>Full name and role</option><option>First name and initial</option><option>Anonymous</option></select></label>
+<label class="ck"><input type="checkbox" id="tp" name="permission_to_publish" value="yes" required>I agree to this being published on peterobami.com and Peter’s social media. I can ask for it to be removed at any time.</label>
+<button class="btn">Send testimonial</button><p class="msg" role="status"></p><p style="font-size:15px;color:var(--g)">See the <a href="privacy.html">privacy notice</a>.</p></form></div></main>
+<footer class="band dark"><div class="in"><span>© 2026 Peter Obami</span><a href="testimonials.html">Testimonials</a><a href="privacy.html">Privacy</a><a href="https://www.linkedin.com/in/peterobami">LinkedIn</a><a href="https://www.instagram.com/peterobami_">Instagram</a><a href="https://twitter.com/peterobami">X</a></div></footer>
+<script src="site.js"></script>
+<script type="module" src="restore.js"></script>
+</body></html>
