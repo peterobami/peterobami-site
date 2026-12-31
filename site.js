@@ -40,3 +40,22 @@ document.querySelectorAll("form.send").forEach(f => f.addEventListener("submit",
 
 // Close the phone menu after choosing a link
 document.querySelector("header details")?.addEventListener("click", e => { if (e.target.closest("a")) e.currentTarget.open = false; });
+
+// Newsletter form from Sender. Loads when the visitor gets near it; the site's own form appears if it cannot load.
+const nl = document.querySelector(".sender-form-field");
+if (nl) {
+  const backup = () => { if (!nl.childElementCount) { nl.remove(); document.getElementById("nlb").hidden = false; } };
+  const load = () => {
+    window.Sender = "sender";
+    window.sender = window.sender || function () { (window.sender.q = window.sender.q || []).push(arguments); };
+    window.sender.l = 1 * new Date();
+    window.sender.on = function (event, callback) { const s = window.sender; s.listeners = s.listeners || {}; (s.listeners[event] = s.listeners[event] || []).push(callback); };
+    const s = document.createElement("script");
+    s.async = true; s.src = "https://cdn.sender.net/accounts_resources/universal.js"; s.onerror = backup;
+    document.head.append(s);
+    window.sender("d98ee45fb82841");
+    setTimeout(backup, 10000);
+  };
+  const near = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { near.disconnect(); load(); } }, {rootMargin: "900px"});
+  near.observe(nl);
+}
