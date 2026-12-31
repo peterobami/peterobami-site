@@ -5,7 +5,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--w);color:var(--k);color-scheme:light;font:17px/1.55 Archivo,Helvetica,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-stretch:112%;font-weight:750;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:22px;line-height:1.2}p{margin:0;max-width:62ch}
-a{color:inherit}img{max-width:100%}
+a{color:inherit}img{max-width:100%;height:auto}
 .band{padding:clamp(56px,8vw,112px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
 .dark{background:var(--k);color:var(--w)}
 .btn{text-align:center;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;background:var(--r);color:#fff;border:0;font:650 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
