@@ -1,2 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://peterobami.com/</loc></url><url><loc>https://peterobami.com/about.html</loc></url><url><loc>https://peterobami.com/programmes.html</loc></url><url><loc>https://peterobami.com/speaking.html</loc></url><url><loc>https://peterobami.com/testimonials.html</loc></url><url><loc>https://peterobami.com/privacy.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://peterobami.com/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://peterobami.com/about.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://peterobami.com/programmes.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://peterobami.com/speaking.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://peterobami.com/testimonials.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://peterobami.com/privacy.html</loc><lastmod>2026-12-31</lastmod></url>
+</urlset>
