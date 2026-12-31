@@ -26,3 +26,5 @@ form{display:grid;gap:16px}
 .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.ck input{width:24px;min-height:24px;height:24px;flex:none;margin:0;accent-color:var(--r)}
 .hp{position:absolute;left:-9999px}
 footer{padding-block:32px}
+header b a{display:inline-flex;align-items:center;gap:10px}header b a::before{content:"";width:32px;height:32px;background:url(icon.svg) center/contain;box-shadow:0 0 0 1px #4a4341;border-radius:7px}
+.alt{justify-self:start}
