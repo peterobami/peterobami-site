@@ -59,3 +59,31 @@ if (nl) {
   const near = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { near.disconnect(); load(); } }, {rootMargin: "900px"});
   near.observe(nl);
 }
+
+// Movement: the journey line draws as you scroll and the statement fills in. Skipped if the visitor has turned animations off.
+if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
+  document.querySelectorAll(".say p").forEach(p => {
+    const t = p.textContent; p.textContent = "";
+    t.split(" ").forEach((w, i) => { if (i) p.append(" "); const s = document.createElement("span"); s.textContent = w; p.append(s); });
+  });
+  const lines = [...document.querySelectorAll(".jy ol")], says = [...document.querySelectorAll(".say p")], root = document.documentElement;
+  let busy = false;
+  const draw = () => {
+    busy = false;
+    const end = innerHeight + scrollY >= root.scrollHeight - 4;
+    for (const o of lines) {
+      const r = o.getBoundingClientRect(), y = end ? r.height : Math.max(0, Math.min(r.height, innerHeight * .72 - r.top));
+      o.style.setProperty("--d", y / r.height);
+      for (const li of o.children) li.classList.toggle("on", li.offsetTop <= y);
+    }
+    for (const p of says) {
+      const r = p.getBoundingClientRect(), k = end ? 1 : (innerHeight * .88 - r.top) / (innerHeight * .42), n = p.children.length;
+      [...p.children].forEach((s, i) => s.classList.toggle("on", k >= (i + 1) / n));
+    }
+  };
+  const ask = () => { if (!busy) { busy = true; requestAnimationFrame(draw); } };
+  root.classList.add("mo"); draw();
+  addEventListener("scroll", ask, {passive: true}); addEventListener("resize", ask);
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in2"); seen.unobserve(e.target); } }), {threshold: .4});
+  document.querySelectorAll(".pg article").forEach(a => seen.observe(a));
+}
