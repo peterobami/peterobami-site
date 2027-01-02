@@ -87,3 +87,24 @@ if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
   const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in2"); seen.unobserve(e.target); } }), {threshold: .4});
   document.querySelectorAll(".pg article").forEach(a => seen.observe(a));
 }
+
+// Visitor counts: Cloudflare Web Analytics, on the live site only. The privacy page has a button to opt out.
+const counted = () => { try { return localStorage.getItem("no-count") !== "1"; } catch { return true; } };
+if (/(^|\.)peterobami\.com$/.test(location.hostname) && counted()) {
+  const s = document.createElement("script");
+  s.type = "module"; s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  s.setAttribute("data-cf-beacon", '{"token": "7d91050cd6d64da9ab4936bfe1126b62"}');
+  document.body.append(s);
+}
+const nc = document.getElementById("nocount");
+if (nc) {
+  const show = () => {
+    nc.textContent = counted() ? "Don’t count my visits" : "Count my visits again";
+    document.getElementById("nocount-msg").textContent = counted() ? "" : "Your visits on this browser are not counted.";
+  };
+  nc.hidden = false; show();
+  nc.addEventListener("click", () => {
+    try { counted() ? localStorage.setItem("no-count", "1") : localStorage.removeItem("no-count"); show(); }
+    catch { document.getElementById("nocount-msg").textContent = "Your browser would not save this choice."; }
+  });
+}
